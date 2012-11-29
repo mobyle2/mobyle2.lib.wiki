@@ -1,5 +1,9 @@
 # Tips
 
+## Travis status
+
+https://api.travis-ci.org/repos/USERNAME/PROJECTNAME/builds
+
 ## Errbit logger
 
 To configure a log handler with errbit, add [airbrakepy](https://github.com/pulseenergy/airbrakepy) to requirements and add to config file:
