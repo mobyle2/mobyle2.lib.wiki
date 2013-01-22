@@ -1,5 +1,11 @@
 # Tips
 
+## Create a new MongoKit class
+
+* Create your class using MongoKit syntax  ;-)
+* Add your new object to mobyle.common.connection, init_mongo register call.
+* If object need to be added to the web dashboard, on mobyle.web://mobyle/web/__init__.py, add your object to the Dashboard.register() method call.
+
 ## Travis status
 
 https://api.travis-ci.org/repos/USERNAME/PROJECTNAME/builds
