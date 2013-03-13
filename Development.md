@@ -1,9 +1,23 @@
 # Tips
 
+##
+each entry point of the application must instanciate a config object with an explicit
+path to a configuration file before any other mobyle module import.
+for instance:
+ `import mobyle.common.config
+cfg = mobyle.common.config.Config(file = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', 'development.ini')))`
+
+this will create a kind of singleton of the config object, so the other call to config just return this object.
+if you have a warning with the followin message: > No configuration file available, using defaults
+then you need to check carefully the config object.
+
+
 ## Create a new MongoKit class
 
 * Create your class using MongoKit syntax  ;-)
-* Add your new object to mobyle.common.connection, init_mongo register call.
+* import object connection from the mobyle.common.connection module.
+* to register the class in mongokit add the decorator @connection.register
+* if you need to use an object from mongokit you need to import the module
 * If object need to be added to the web dashboard, on mobyle.web://mobyle/web/__init__.py, add your object to the Dashboard.register() method call.
 
 ## Travis status
