@@ -4,11 +4,12 @@
 each entry point of the application must instanciate a config object with an explicit
 path to a configuration file before any other mobyle module import.
 for instance:
+
  `import mobyle.common.config`
  `cfg = mobyle.common.config.Config(file = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', 'development.ini')))`
 
 this will create a kind of singleton of the config object, so the other call to config just return this object.
-if you have a warning with the followin message: > No configuration file available, using defaults
+if you have a warning with the following message:` No configuration file available, using defaults`
 then you need to check carefully the config object.
 
 
