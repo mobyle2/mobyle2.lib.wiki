@@ -1,6 +1,7 @@
 # Tips
 
-##
+## How to instanciate a config object
+
 each entry point of the application must instanciate a config object with an explicit
 path to a configuration file before any other mobyle module import.
 for instance:
