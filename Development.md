@@ -1,8 +1,8 @@
 # Tips
 
-## How to instanciate a config object
+## How to instantiate a config object
 
-each entry point of the application must instanciate a config object with an explicit
+each entry point of the application must instantiate a config object with an explicit
 path to a configuration file before any other mobyle module import.
 for instance:
 
@@ -32,7 +32,7 @@ Import the Mongokit connection object
       
      from mobyle.common.connection import connection
 
-By importing users all class in users which are decorated with @connection.register are registered in conection 
+By importing users all class in users which are decorated with @connection.register are registered in connection 
 
       from mobyle.common import users
 
